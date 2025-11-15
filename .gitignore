@@ -1,0 +1,28 @@
+### Insert below
+backend/venv/
+
+# dependencies
+frontend/node_modules/
+/.pnp
+.pnp.js
+/dist
+
+# testing
+/coverage
+
+# production
+/build
+
+# backend
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# misc
+.DS_Store
+.env
+/.vscode/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

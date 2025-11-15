@@ -1,0 +1,21 @@
+:root {
+  /* Primary colors */
+  --color-primary: #1252D2;         /*   var(--color-primary);          */
+  --color-secondary: #386EDA;       /*   var(--color-secondary);        */
+  --color-gray: #686565;            /*   var(--color-gray);             */
+
+  /* Background colors */
+  --color-bg-main: #101622;         /*   var(--color-bg-main);          */
+  --color-bg-container: #1A2231;    /*   var(--color-bg-container);     */
+  --color-textinput-background: #262E40;
+  /* var(--color-textinput-background);  */
+
+  /* Text colors */
+  --color-text-main: #ffffff;       /*   var(--color-text-main);        */
+  --color-text-secondary: #b0b7d2;  /*   var(--color-text-secondary);   */
+  --color-text-error: #ff5555;      /*   var(--color-text-error);       */
+  --color-text-blue: #386EDA;       /*   var(--color-text-blue);        */
+
+  /* Border colors */
+  --color-border-input: #2f3c75;    /*   var(--color-border-input);     */
+}
